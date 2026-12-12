@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#attendance -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduLens - Student Performance Analytics</title>
+
+    <link rel="stylesheet" href="./EduLens - Student Performance Analytics_files/edulens.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>EduLens</h1>
+        <p>Student Performance Analytics</p>
+    </header>
+
+    <nav>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#">Dashboard</a>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#marks">Marks &amp; Grades</a>
+        <section id="marks" class="marks-section">
+
+    <h2>Marks &amp; Grades</h2>
+
+    <div class="marks-form">
+
+        <input type="text" id="subject" placeholder="Enter Subject">
+
+        <input type="number" id="marksInput" placeholder="Enter Marks" min="0" max="100">
+
+        <button onclick="addMarks()">Add Marks</button>
+
+    </div>
+
+    <table id="marksTable">
+
+        <tbody><tr>
+            <th>Subject</th>
+            <th>Marks</th>
+            <th>Grade</th>
+        </tr>
+
+    <tr><td>python</td><td>12</td><td>F</td></tr><tr><td>20</td><td>0</td><td>F</td></tr><tr><td>python</td><td>90</td><td>A+</td></tr></tbody></table>
+
+</section>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#attendance">Attendance</a>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#assignment">Assignments</a>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#feedback">Feedback</a>
+        <a href="file:///C:/Users/ADMIN/Documents/HTML/jayasree/edulens/edulens.htm#reports">Reports</a>
+    </nav>
+
+    <main>
+
+        <h2>Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Overall Class Average</h3>
+                <p>88.5%</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance Rate</h3>
+                <p>94.2%</p>
+            </div>
+
+            <div class="card">
+                <h3>Assignments Completed</h3>
+                <p>1240 / 1300</p>
+            </div>
+
+            <div class="card">
+                <h3>Top Subject</h3>
+                <p>Mathematics - 92%</p>
+            </div>
+
+        </div>
+
+        <section class="welcome">
+            <h2>Welcome to EduLens</h2>
+
+            <p>
+                EduLens helps students and teachers track,
+                analyze, and improve academic performance.
+            </p>
+        </section>
+        <section id="marks" class="marks-section">
+
+    <h2>Marks &amp; Grades</h2>
+
+    <table>
+        <tbody><tr>
+            <th>Subject</th>
+            <th>Marks</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td>Mathematics</td>
+            <td>92</td>
+            <td>A+</td>
+        </tr>
+
+        <tr>
+            <td>Python</td>
+            <td>88</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Database</td>
+            <td>85</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Artificial Intelligence</td>
+            <td>90</td>
+            <td>A+</td>
+        </tr>
+
+    </tbody></table>
+
+</section>
+<section id="performance" class="performance-section">
+
+    <h2>Performance Trend Analysis</h2>
+
+    <p>Student performance comparison across semesters</p>
+
+    <div class="chart">
+
+        <div class="bar">
+            <span>Semester 1</span>
+            <div class="bar-fill sem1">72%</div>
+        </div>
+
+        <div class="bar">
+            <span>Semester 2</span>
+            <div class="bar-fill sem2">78%</div>
+        </div>
+
+        <div class="bar">
+            <span>Semester 3</span>
+            <div class="bar-fill sem3">85%</div>
+        </div>
+
+        <div class="bar">
+            <span>Semester 4</span>
+            <div class="bar-fill sem4">92%</div>
+        </div>
+
+    </div>
+
+    <p class="growth">
+        Overall performance is improving.
+    </p>
+
+</section>
+<section id="assignments" class="assignment-section">
+
+    <h2>Exam &amp; Homework Hub</h2>
+
+    <div class="assignment-container">
+
+        <div class="assignment-card">
+            <h3>Mathematics Test</h3>
+            <p><b>Date:</b> 25 August 2026</p>
+            <p><b>Status:</b> Upcoming</p>
+        </div>
+
+        <div class="assignment-card">
+            <h3>Python Assignment</h3>
+            <p><b>Due Date:</b> 28 August 2026</p>
+            <p><b>Status:</b> Submitted</p>
+        </div>
+
+        <div class="assignment-card">
+            <h3>Database Homework</h3>
+            <p><b>Due Date:</b> 30 August 2026</p>
+            <p><b>Status:</b> Pending</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="feedback" class="feedback-section">
+
+    <h2>Teacher Feedback</h2>
+
+    <div class="feedback-card">
+
+        <h3>Mathematics - Unit Test</h3>
+
+        <p>
+            <b>Teacher's Remark:</b>
+        </p>
+
+        <p>
+            Good performance. Your concepts are clear.
+            Practice more problem-solving questions to improve
+            your score further.
+        </p>
+
+        <p class="feedback-date">
+            Feedback Date: 18 August 2026
+        </p>
+
+    </div>
+
+    <div class="feedback-card">
+
+        <h3>Python - Assignment</h3>
+
+        <p>
+            <b>Teacher's Remark:</b>
+        </p>
+
+        <p>
+            Good work. Try to improve your code structure
+            and add more comments for better readability.
+        </p>
+
+        <p class="feedback-date">
+            Feedback Date: 18 August 2026
+        </p>
+
+    </div>
+
+</section>
+<section id="reports" class="report-section">
+
+    <h2>Student Progress Report</h2>
+
+    <div class="report-card">
+
+        <h3>EduLens - Progress Report</h3>
+
+        <p><b>Student Name:</b> John Doe</p>
+        <p><b>Roll No:</b> 101</p>
+
+        <hr>
+
+        <h3>Academic Performance</h3>
+
+        <table>
+            <tbody><tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+
+            <tr>
+                <td>Mathematics</td>
+                <td>92</td>
+                <td>A+</td>
+            </tr>
+
+            <tr>
+                <td>Python</td>
+                <td>88</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Database</td>
+                <td>85</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Artificial Intelligence</td>
+                <td>90</td>
+                <td>A+</td>
+            </tr>
+        </tbody></table>
+
+        <div class="report-summary">
+
+            <p><b>Overall Average:</b> 88.75%</p>
+
+            <p><b>Attendance:</b> 94%</p>
+
+            <p><b>Overall Performance:</b> Excellent</p>
+
+        </div>
+
+        <button onclick="generateReport()">
+            Generate Report
+        </button>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="./EduLens - Student Performance Analytics_files/edulens.js"></script>
+
+
+
+</body></html>
