@@ -1,34 +1,50 @@
-<h1 align="center">Hi 👋, I'm Kumar Jayasree</h1>
-<h3 align="center">Aspiring Software Developer | Java Programmer | DSA Learner | Interested in Full Stack Development</h3>
+# 👋 Hi, I'm Kumar Jayasree
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jayasree153&label=Profile%20views&color=0e75b6&style=flat" alt="jayasree153" /> </p>
+### Aspiring Software Developer | Java Programmer | DSA Learner | B.Tech Artificial Intelligence Student
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jayasree153" alt="jayasree153" /></a> </p>
+I'm a passionate student interested in software development, problem-solving, and learning new technologies. I enjoy building beginner-friendly projects and improving my programming skills every day.
 
-- 🔭 I’m currently working on **Learning Python Programming**
+- 🎓 Pursuing B.Tech in Artificial Intelligence
+- 💻 Currently learning Java and Python
+- 🌱 Exploring Data Structures and Algorithms (DSA)
+- 🌐 Learning HTML, CSS, and JavaScript
+- 🐍 Exploring NumPy and Pandas
+- 👯 Interested in collaborating on beginner-friendly projects
+- 🎯 Goal: Become a skilled Software Developer
+- 📫 Email: [kumarjayasree775@gmail.com](mailto\:kumarjayasree775@gmail.com)
 
-- 🌱 I’m currently learning **Python, NumPy, Pandas, HTML, CSS, JavaScript, Java advance**
+---
 
-- 👯 I’m looking to collaborate on **Beginner-friendly Python Projects**
+## 🚀 My Projects
 
-- 💬 Ask me about **Python Programming**
+- **ATM Simulation** – A Java console-based ATM application.
+- **EduLens** – Student Performance Analytics Website.
+- **Brew Beans** – Coffee Shop Website.
+- **Student Registration System** – A student information management project.
+- **Calculator** – A simple calculator using web technologies.
 
-- 📫 How to reach me **kumarjayasree775@gmail.com**
+---
 
-- ⚡ Fun fact **I enjoy learning new programming languages!**
+## 🛠️ Languages and Tools
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kumar jayasree" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kumar jayasree" height="30" width="40" /></a>
-<a href="https://instagram.com/_____sreee___" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_____sreee___" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/jayasree___" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jayasree___" height="30" width="40" /></a>
-</p>
+\<p align="left"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" width="45" height="45" alt="Java"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="45" height="45" alt="Python"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)" width="45" height="45" alt="HTML"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)" width="45" height="45" alt="CSS"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="45" height="45" alt="JavaScript"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" width="45" height="45" alt="MySQL"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="45" height="45" alt="Git"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="45" height="45" alt="GitHub"/> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" width="45" height="45" alt="VS Code"/> \</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jayasree153&show_icons=true&locale=en&layout=compact" alt="jayasree153" /></p>
+## 📊 GitHub Statistics
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jayasree153&show_icons=true&locale=en" alt="jayasree153" /></p>
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=jayasree153&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=jayasree153\&show_icons=true\&theme=tokyonight)" alt="GitHub Stats"/> \</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jayasree153&" alt="jayasree153" /></p>
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jayasree153&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=jayasree153\&layout=compact\&theme=tokyonight)" alt="Top Languages"/> \</p>
+
+\<p align="center"> \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=jayasree153&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=jayasree153\&theme=tokyonight)" alt="GitHub Streak"/> \</p>
+
+---
+
+## 🔗 Connect With Me
+
+\<p align="left"> \<a href="[https://instagram.com/\_\_\_\_\_sreee\_\_\_](https://instagram.com/_____sreee___)"> \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg)" width="40" height="40" alt="Instagram"/> \</a> \<a href="[https://www.leetcode.com/jayasree\_\_\_](https://www.leetcode.com/jayasree___)"> \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" width="40" height="40" alt="LeetCode"/> \</a> \</p>
+
+---
+
+⭐ *"Learning every day, building step by step, and growing as a developer!"*
